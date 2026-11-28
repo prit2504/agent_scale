@@ -1,0 +1,14 @@
+[project]
+name = "agents-scale"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi[standard]>=0.162.4",
+    "langchain>=1.4.10",
+    "langchain-openai>=1.7.4",
+    "langgraph>=1.2.20",
+    "pyjwt[crypto]>=2.15.1",
+    "redis>=8.1.0",
+]
